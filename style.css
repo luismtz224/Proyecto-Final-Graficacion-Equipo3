@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    background-color: #f0f2f5;
+}
+
+#pantalla-inicio {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); /* degradado elegante */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logos-container {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    height: 80px;
+    filter: drop-shadow(0px 4px 8px rgba(0,0,0,0.3));
+}
+
+.info-proyecto h2 { font-weight: 300; font-size: 1.2rem; }
+.info-proyecto h3 { font-weight: 400; margin-bottom: 10px; color: #ffd700; }
+.info-proyecto h1 { font-size: 3rem; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 2px; }
+
+.equipo-label {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-top: 20px;
+    border-bottom: 2px solid #ffd700;
+    display: inline-block;
+}
+
+.equipo-lista {
+    margin: 20px 0;
+}
+
+.equipo-lista ul {
+    list-style: none;
+}
+
+.equipo-lista li {
+    font-size: 1.1rem;
+    margin: 5px 0;
+    opacity: 0.9;
+}
+
+.docente-info {
+    margin-bottom: 40px;
+    font-size: 1rem;
+}
+
+#btn-iniciar {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1a2a6c;
+    background-color: #ffd700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+#btn-iniciar:hover {
+    background-color: #fff;
+    transform: scale(1.1);
+}
+
+#scene-container {
+    width: 100vw;
+    height: 100vh;
+}

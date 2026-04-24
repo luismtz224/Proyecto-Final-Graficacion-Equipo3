@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final - Graficación</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="pantalla-inicio">
+        <div class="logos-container">
+            <img src="./assets/textures/logo-tecnm.png" alt="Logo TecNM" class="logo">
+            <img src="./assets/textures/logo-it-saltillo.png" alt="Logo ITS" class="logo">
+        </div>
+
+        <div class="info-proyecto">
+            <h2>Instituto Tecnológico de Saltillo</h2>
+            <h3>Graficación - Proyecto Final</h3>
+            <h1>Escena Primaveral 3D</h1>
+            <p class="equipo-label">Equipo #3</p>
+        </div>
+
+        <div class="equipo-lista">
+            <ul>
+                <li>Luis Fernando Martínez Muñiz</li>
+                <li>Sofia Cortes</li>
+                <li>Ángel Raúl Medrano Cepeda</li>
+            </ul>
+        </div>
+
+        <div class="docente-info">
+            <p>Docente: <strong>MII. Ariana Elizabeth Velasco Pacheco</strong></p>
+        </div>
+
+        <button id="btn-iniciar">Entrar a la Escena</button>
+    </div>
+
+    <div id="scene-container" style="display: none;"></div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
